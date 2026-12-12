@@ -30,4 +30,4 @@ Hi, I'm Shuvo (`TGB-HellButterfly`), a cybersecurity learner and Linux enthusias
 
 # Writing
 
-- **[I Built a Network Checker in Bash – Here Is How It Works and How I Tested It](<Your-Medium-Article-URL>)** — Published on Medium ([https://medium.com/@TGB-HellButterfly](https://medium.com/@tgbhellbutterfly))
+- **[I Built a Network Checker in Bash – Here Is How It Works and How I Tested It]([<Your-Medium-Article-URL>](https://medium.com/@tgbhellbutterfly/automating-lab-health-checks-in-bash-how-i-built-and-tested-network-checker-7d8f4a83c36f))** — Published on Medium ([https://medium.com/@TGB-HellButterfly](https://medium.com/@tgbhellbutterfly))
