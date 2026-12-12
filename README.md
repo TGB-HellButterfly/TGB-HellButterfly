@@ -25,8 +25,8 @@ Hi, I'm Shuvo (`TGB-HellButterfly`), a cybersecurity learner and Linux enthusias
 
 # Practice
 
-- **TryHackMe:** [https://tryhackme.com/p/TGBHellButterfly](https://tryhackme.com/p/TGBHellButterfly)[span_4](start_span)[span_4](end_span)
-- **HackTheBox:** [https://profile.hackthebox.com/profile/01a26985-01de-79a5-bbc4-ee75289ed097](https://profile.hackthebox.com/profile/01a26985-01de-79a5-bbc4-ee75289ed097)[span_5](start_span)[span_5](end_span)
+- **TryHackMe:** [https://tryhackme.com/p/TGBHellButterfly](https://tryhackme.com/p/TGBHellButterfly)
+- **HackTheBox:** [https://profile.hackthebox.com/profile/01a26985-01de-79a5-bbc4-ee75289ed097](https://profile.hackthebox.com/profile/01a26985-01de-79a5-bbc4-ee75289ed097)
 
 # Writing
 
